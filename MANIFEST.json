@@ -17,7 +17,6 @@
   "MAN_TAMPER_RESULTS.json": "e000bbec44ca2c49d123dea60506422443b416958e80529b6b3412d32c52a88d",
   "SALTS.json": "7a7ed8ac41bbcb1dc6b0e4568e5444d7ce2b6d5a30665558852a64c9579ad749",
   "MAN_NEXT_PLAN.md": "8080ecc2f0493d067125215ac5aafbfe822c80fbf7d5ffce5f455e76703fdfd8",
-  "verify_man_offline.py": "b194e6579894123ef720a1864bf01def376833c4e51e504cdba0441de1d4ec07",
   "bundle/MAN_SIGNED_BODY.json": "fa519d0a9472dff3251921169c8bdaec0e4f43c8dd0e6a3d4a498fb858e8533d",
   "bundle/MAN_PILOT.json": "de55d4ef7738a0ae0b8bd27f05702fe29f7f01df71b0305bae9635d16b5ccd73",
   "bundle/MAN_ACCEPTANCE_REGISTRY.json": "8753edd90463932a9ade7be42b3485c5fa814a28d1ca5df93a03f4d63af338e8",
@@ -40,5 +39,5 @@
   "pilot/MAN_RUN_REPORT.json": "14c940f753c78e3259f40a0b198e48612d38ffd38c2db14ccf19426b453326c4",
   "pilot/SALTS.json": "1edfe4efd88e5b2b0cb6c112c8bd7dd2a617d9e051f48a0849849c80800ca965"
  },
- "count": 37
+ "count": 36
 }
